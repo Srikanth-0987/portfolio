@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ramtenki Srikanth — AI/ML Developer portfolio. Machine Learning, Deep Learning, Computer Vision & Explainable AI." />
+  <meta name="theme-color" content="#05070f" />
+  <title>Ramtenki Srikanth | AI/ML Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="Primary">
+      <a href="#home" class="brand">SRK<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home" data-section="home">Home</a></li>
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#aiml" data-section="aiml">AI/ML</a></li>
+        <li><a href="#skills" data-section="skills">Skills</a></li>
+        <li><a href="#projects" data-section="projects">Projects</a></li>
+        <li><a href="#aitools" data-section="aitools">AI Tools</a></li>
+        <li><a href="#experience" data-section="experience">Experience</a></li>
+        <li><a href="#education" data-section="education">Education</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="assets/Ramtenki_Srikanth_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="icon-btn" href="https://linkedin.com/in/ramtenki-srikanth-1b600737a" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="Add your GitHub URL">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1 class="hero-name">
+            <span>RAMTENKI</span>
+            <span class="accent">SRIKANTH</span>
+          </h1>
+          <p class="hero-role">AI/ML Developer</p>
+          <div class="typewriter-wrap" aria-live="polite">
+            <span class="typewriter" id="typewriter">Machine Learning</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </div>
+          <p class="hero-tagline">Building Intelligent Systems with AI.</p>
+          <p class="hero-desc">
+            Artificial Intelligence &amp; Machine Learning undergraduate focused on building practical AI systems across Machine Learning, Deep Learning, Computer Vision and Explainable AI — while exploring Generative AI, RAG, LLMs and modern AI development tools.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore My AI Projects</a>
+            <a href="assets/Ramtenki_Srikanth_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Resume</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://linkedin.com/in/ramtenki-srikanth-1b600737a" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:srikanthramtenki9@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="portrait-stage" id="portraitStage">
+            <div class="neural-ring ring-1"></div>
+            <div class="neural-ring ring-2"></div>
+            <div class="neural-ring ring-3"></div>
+            <div class="portrait-frame">
+              <img src="assets/profile.jpeg" alt="Ramtenki Srikanth — AI/ML Developer" width="420" height="520" class="portrait-img" />
+              <div class="portrait-glow"></div>
+            </div>
+            <span class="float-label" style="--x:-18%; --y:12%">AI</span>
+            <span class="float-label" style="--x:88%; --y:18%">ML</span>
+            <span class="float-label" style="--x:-12%; --y:48%">DL</span>
+            <span class="float-label" style="--x:92%; --y:52%">CV</span>
+            <span class="float-label" style="--x:8%; --y:82%">XAI</span>
+            <span class="float-label" style="--x:78%; --y:78%">LLM</span>
+            <svg class="neural-lines" viewBox="0 0 400 480" aria-hidden="true">
+              <line x1="80" y1="80" x2="200" y2="200" />
+              <line x1="320" y1="90" x2="220" y2="210" />
+              <line x1="60" y1="240" x2="180" y2="250" />
+              <line x1="340" y1="260" x2="230" y2="270" />
+              <line x1="90" y1="380" x2="190" y2="320" />
+              <line x1="310" y1="370" x2="220" y2="320" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-label reveal">01 / ABOUT</div>
+        <h2 class="section-title reveal">Engineering Intelligence Into<br /><span class="grad-text">Real-World Solutions.</span></h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm an Artificial Intelligence &amp; Machine Learning undergraduate at <strong>GRIET, Hyderabad</strong>, passionate about building intelligent systems that solve practical problems.
+            </p>
+            <p>
+              My primary interests are <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Computer Vision</strong> and <strong>Explainable AI</strong>.
+            </p>
+            <p>
+              I have worked on multimodal AI systems combining image and structured clinical data and explored CNN and ConvNeXt architectures, transfer learning, image preprocessing, augmentation and Grad-CAM explainability.
+            </p>
+            <p>
+              Alongside core AI/ML, I actively explore Generative AI, Large Language Models, RAG, prompt engineering and modern AI development tools including ChatGPT, Claude and Gemini.
+            </p>
+          </div>
+          <div class="keyword-cloud reveal delay-1">
+            <button class="keyword active" type="button">AI</button>
+            <button class="keyword" type="button">Machine Learning</button>
+            <button class="keyword" type="button">Deep Learning</button>
+            <button class="keyword" type="button">Computer Vision</button>
+            <button class="keyword" type="button">XAI</button>
+            <button class="keyword" type="button">Generative AI</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI/ML EXPERTISE -->
+    <section id="aiml" class="section aiml">
+      <div class="container">
+        <div class="section-label reveal">02 / AI &amp; MACHINE LEARNING</div>
+        <h2 class="section-title reveal">My AI/ML Stack</h2>
+        <p class="section-sub reveal">Primary focus — practical machine learning and deep learning systems.</p>
+        <div class="aiml-grid">
+          <article class="aiml-card tilt reveal" data-tilt>
+            <div class="aiml-icon">ML</div>
+            <h3>Machine Learning</h3>
+            <ul>
+              <li>Supervised Learning Concepts</li>
+              <li>Model Training</li>
+              <li>Model Evaluation</li>
+              <li>Data Preprocessing</li>
+              <li>Feature / Data Analysis</li>
+            </ul>
+          </article>
+          <article class="aiml-card tilt reveal delay-1" data-tilt>
+            <div class="aiml-icon">DL</div>
+            <h3>Deep Learning</h3>
+            <ul>
+              <li>CNN</li>
+              <li>ConvNeXt</li>
+              <li>Transfer Learning</li>
+              <li>Image Classification</li>
+              <li>Model Fine-Tuning</li>
+            </ul>
+          </article>
+          <article class="aiml-card tilt reveal delay-2" data-tilt>
+            <div class="aiml-icon">CV</div>
+            <h3>Computer Vision</h3>
+            <ul>
+              <li>Image Processing</li>
+              <li>Image Preprocessing</li>
+              <li>Image Augmentation</li>
+              <li>OpenCV</li>
+              <li>Medical Image Analysis</li>
+            </ul>
+          </article>
+          <article class="aiml-card tilt reveal delay-1" data-tilt>
+            <div class="aiml-icon">XAI</div>
+            <h3>Explainable AI</h3>
+            <ul>
+              <li>Grad-CAM</li>
+              <li>Model Interpretability</li>
+              <li>Prediction Visualization</li>
+            </ul>
+          </article>
+          <article class="aiml-card tilt featured reveal delay-2" data-tilt>
+            <div class="aiml-icon">MM</div>
+            <h3>Multimodal AI</h3>
+            <ul>
+              <li>Image Data</li>
+              <li>Clinical / Structured Data</li>
+              <li>Multimodal Prediction</li>
+              <li>AI Decision-Support Workflows</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIBRARIES -->
+    <section id="skills" class="section libraries">
+      <div class="container">
+        <div class="section-label reveal">03 / LIBRARIES &amp; TECHNOLOGIES</div>
+        <h2 class="section-title reveal">Core AI/ML Technologies</h2>
+        <div class="lib-grid">
+          <div class="lib-card prominent tilt reveal" data-tilt><span class="lib-name">Python</span><span class="lib-tag">Primary</span></div>
+          <div class="lib-card prominent tilt reveal delay-1" data-tilt><span class="lib-name">PyTorch</span><span class="lib-tag">Deep Learning</span></div>
+          <div class="lib-card prominent tilt reveal delay-2" data-tilt><span class="lib-name">TensorFlow</span><span class="lib-tag">Deep Learning</span></div>
+          <div class="lib-card tilt reveal" data-tilt><span class="lib-name">Scikit-Learn</span></div>
+          <div class="lib-card tilt reveal delay-1" data-tilt><span class="lib-name">OpenCV</span></div>
+          <div class="lib-card tilt reveal delay-2" data-tilt><span class="lib-name">Pandas</span></div>
+          <div class="lib-card tilt reveal" data-tilt><span class="lib-name">NumPy</span></div>
+        </div>
+
+        <div class="skills-secondary">
+          <div class="skill-block reveal">
+            <h3>Programming</h3>
+            <div class="chip-row">
+              <span class="chip primary-chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">C</span>
+            </div>
+          </div>
+          <div class="skill-block reveal delay-1">
+            <h3>Development</h3>
+            <div class="chip-row">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Google Colab</span>
+              <span class="chip">Streamlit</span>
+              <span class="chip">SQL</span>
+              <span class="chip">REST APIs</span>
+            </div>
+          </div>
+          <div class="skill-block reveal delay-2">
+            <h3>Core Computer Science</h3>
+            <div class="chip-row">
+              <span class="chip">Data Structures</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">Operating Systems</span>
+              <span class="chip">Computer Networks</span>
+              <span class="chip">Software Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-label reveal">04 / PROJECTS</div>
+        <h2 class="section-title reveal">Featured AI Project</h2>
+
+        <article class="featured-project reveal">
+          <div class="fp-badge">NATIONAL-LEVEL HACKATHON AI PROJECT</div>
+          <div class="fp-top">
+            <div class="fp-content">
+              <h3>AI-Powered Oral Cancer Detection &amp; Risk Assessment System</h3>
+              <p>
+                Developed a multimodal AI solution combining oral cancer images with clinical patient data for cancer detection and risk assessment.
+              </p>
+              <div class="metric-display">
+                <div class="metric">
+                  <span class="metric-value">~94–95%</span>
+                  <span class="metric-label">Validation Accuracy</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">Multimodal</span>
+                  <span class="metric-label">Image + Clinical Data</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">Grad-CAM</span>
+                  <span class="metric-label">Explainable AI</span>
+                </div>
+              </div>
+              <div class="tech-tags">
+                <span>Python</span><span>CNN</span><span>ConvNeXt</span><span>Deep Learning</span>
+                <span>Computer Vision</span><span>Transfer Learning</span><span>Grad-CAM</span>
+                <span>Explainable AI</span><span>TensorFlow / PyTorch</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pipeline reveal">
+            <h4>AI Pipeline Architecture</h4>
+            <div class="pipeline-flow" id="pipeline">
+              <div class="pipe-node" data-step="1">
+                <span class="pipe-icon">IMG</span>
+                <strong>Oral Image</strong>
+                <small>+ Clinical Data</small>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true"></div>
+              <div class="pipe-node" data-step="2">
+                <span class="pipe-icon">PRE</span>
+                <strong>Preprocessing</strong>
+                <small>Augmentation</small>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true"></div>
+              <div class="pipe-node" data-step="3">
+                <span class="pipe-icon">DL</span>
+                <strong>Deep Learning</strong>
+                <small>CNN / ConvNeXt</small>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true"></div>
+              <div class="pipe-node" data-step="4">
+                <span class="pipe-icon">OUT</span>
+                <strong>Prediction</strong>
+                <small>Classification</small>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true"></div>
+              <div class="pipe-node" data-step="5">
+                <span class="pipe-icon">XAI</span>
+                <strong>Grad-CAM</strong>
+                <small>Explainable Result</small>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true"></div>
+              <div class="pipe-node" data-step="6">
+                <span class="pipe-icon">RSK</span>
+                <strong>Risk Assessment</strong>
+                <small>Decision Support</small>
+              </div>
+            </div>
+          </div>
+
+          <ul class="fp-highlights">
+            <li>Developed a multimodal AI approach combining images and clinical patient information</li>
+            <li>Worked with oral cancer image datasets and applied image preprocessing &amp; augmentation</li>
+            <li>Used transfer learning and explored CNN and ConvNeXt architectures</li>
+            <li>Achieved approximately 94–95% validation accuracy</li>
+            <li>Applied Grad-CAM for model explainability</li>
+            <li>Designed a clinical decision-support workflow</li>
+          </ul>
+        </article>
+
+        <h3 class="sub-heading reveal">Other Projects</h3>
+        <div class="project-grid">
+          <article class="project-card tilt reveal" data-tilt>
+            <span class="p-num">02</span>
+            <h4>Hostel / PG Platform &amp; Rent Automation</h4>
+            <p>Workflow-driven platform concept for hostel/PG discovery, rent tracking, tenant management and automated operational workflows.</p>
+            <div class="tech-tags sm">
+              <span>AI Automation</span><span>n8n</span><span>APIs</span><span>Web Dev</span>
+            </div>
+          </article>
+          <article class="project-card tilt reveal delay-1" data-tilt>
+            <span class="p-num">03</span>
+            <h4>AI Content Automation Workflow</h4>
+            <p>Recurring AI workflow for researching Generative AI and technology developments, summarizing information and structuring it for content creation.</p>
+            <div class="tech-tags sm">
+              <span>LLMs</span><span>ChatGPT</span><span>Prompt Engineering</span><span>Automation</span>
+            </div>
+          </article>
+          <article class="project-card tilt reveal delay-2" data-tilt>
+            <span class="p-num">04</span>
+            <h4>AI-Assisted Product Development</h4>
+            <p>Building applications using modern AI-assisted development workflows — ChatGPT for ideation and Claude/Claude Code for research, coding and iterative features.</p>
+            <div class="tech-tags sm">
+              <span>Claude</span><span>ChatGPT</span><span>Prompt Engineering</span><span>Rapid Prototyping</span>
+            </div>
+          </article>
+          <article class="project-card tilt reveal" data-tilt>
+            <span class="p-num">05</span>
+            <h4>Home Automation Using IoT</h4>
+            <p>Prototype IoT solution for remote monitoring and control of household devices — hardware/software integration.</p>
+            <div class="tech-tags sm">
+              <span>IoT</span><span>Automation</span><span>Hardware Integration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI TOOLS -->
+    <section id="aitools" class="section aitools">
+      <div class="container">
+        <div class="section-label reveal">05 / AI TOOLS</div>
+        <h2 class="section-title reveal">Working With The Modern<br /><span class="grad-text">AI Ecosystem.</span></h2>
+        <p class="section-sub reveal">AI-Augmented Engineering — not just asking questions, but shipping with intelligent tools.</p>
+
+        <div class="tool-cards">
+          <article class="tool-card tilt reveal" data-tilt>
+            <h3>ChatGPT</h3>
+            <div class="tool-flow">
+              <span>Prompt Engineering</span>
+              <span>Ideation</span>
+              <span>Problem Solving</span>
+              <span>AI-Assisted Development</span>
+            </div>
+          </article>
+          <article class="tool-card tilt reveal delay-1" data-tilt>
+            <h3>Claude / Claude Code</h3>
+            <div class="tool-flow">
+              <span>Research</span>
+              <span>Coding</span>
+              <span>Feature Development</span>
+              <span>Iterative Development</span>
+            </div>
+          </article>
+          <article class="tool-card tilt reveal delay-2" data-tilt>
+            <h3>Gemini</h3>
+            <div class="tool-flow">
+              <span>AI Research</span>
+              <span>Experimentation</span>
+              <span>Multimodal Exploration</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="genai-grid reveal">
+          <div class="genai-item">Generative AI</div>
+          <div class="genai-item">Large Language Models</div>
+          <div class="genai-item">RAG</div>
+          <div class="genai-item">Prompt Engineering</div>
+          <div class="genai-item">AI-Assisted Development</div>
+          <div class="genai-item">LLM Workflows</div>
+        </div>
+
+        <!-- Automation (supporting) -->
+        <div class="automation-block reveal">
+          <h3>AI Automation &amp; Intelligent Workflows</h3>
+          <p class="muted">Supporting capability — orchestrating intelligent multi-step systems.</p>
+          <div class="workflow-nodes">
+            <div class="wf-node">Trigger</div>
+            <span class="wf-arrow">→</span>
+            <div class="wf-node">Data / Research</div>
+            <span class="wf-arrow">→</span>
+            <div class="wf-node accent-node">LLM</div>
+            <span class="wf-arrow">→</span>
+            <div class="wf-node">Processing</div>
+            <span class="wf-arrow">→</span>
+            <div class="wf-node">Structured Output</div>
+            <span class="wf-arrow">→</span>
+            <div class="wf-node">Automation</div>
+          </div>
+          <div class="chip-row">
+            <span class="chip">n8n</span>
+            <span class="chip">AI Workflow Automation</span>
+            <span class="chip">Scheduled AI Tasks</span>
+            <span class="chip">Triggered Workflows</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">LLM-powered Workflows</span>
+            <span class="chip">Antigravity</span>
+            <span class="chip">Lovable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-label reveal">06 / EXPERIENCE</div>
+        <h2 class="section-title reveal">Active Development</h2>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-meta">
+                <span class="tl-status">Ongoing</span>
+                <span class="tl-org">Self-Directed Project</span>
+              </div>
+              <h3>AI Content Automation Workflow</h3>
+              <ul>
+                <li>AI news research</li>
+                <li>LLM summarization</li>
+                <li>Prompt engineering</li>
+                <li>Structured content generation</li>
+                <li>Automated recurring workflows</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal delay-1">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-meta">
+                <span class="tl-status">Ongoing</span>
+                <span class="tl-org">Self-Directed Project</span>
+              </div>
+              <h3>AI-Assisted Product Build</h3>
+              <ul>
+                <li>AI-assisted application development</li>
+                <li>ChatGPT for prompt engineering and ideation</li>
+                <li>Claude / Claude Code for research and development</li>
+                <li>Iterative feature development</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal delay-2">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-meta">
+                <span class="tl-status">2026 – Present</span>
+                <span class="tl-org">GRIET</span>
+              </div>
+              <h3>Campus Recruitment Training</h3>
+              <ul>
+                <li>Java &amp; Python problem solving</li>
+                <li>Data Structures</li>
+                <li>Aptitude &amp; placement preparation</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & ACHIEVEMENTS -->
+    <section id="education" class="section education">
+      <div class="container">
+        <div class="section-label reveal">07 / EDUCATION</div>
+        <h2 class="section-title reveal">Education &amp; Achievements</h2>
+        <div class="edu-grid">
+          <article class="edu-card primary-edu glass reveal">
+            <span class="edu-degree">B.Tech</span>
+            <h3>Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="edu-school">Gokaraju Rangaraju Institute of Engineering and Technology</p>
+            <p class="edu-loc">GRIET, Hyderabad</p>
+            <p class="edu-year">2025 – 2028</p>
+            <div class="edu-highlight">
+              <span>ARTIFICIAL INTELLIGENCE</span>
+              <span>&amp;</span>
+              <span>MACHINE LEARNING</span>
+            </div>
+          </article>
+          <article class="edu-card glass reveal delay-1">
+            <span class="edu-degree">Diploma</span>
+            <h3>Computer Science Engineering</h3>
+            <p class="edu-school">Government Polytechnic College</p>
+            <p class="edu-year">2022 – 2025</p>
+            <div class="chip-row">
+              <span class="chip">Data Structures</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">OS</span>
+              <span class="chip">Networks</span>
+              <span class="chip">SE</span>
+              <span class="chip">Python</span>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-heading reveal">Certifications &amp; Achievements</h3>
+        <div class="achieve-grid">
+          <article class="achieve-card tilt reveal" data-tilt>
+            <span class="achieve-year">2026</span>
+            <h4>Tata — GenAI Powered Data Analytics</h4>
+            <p class="muted">Job Simulation via Forage</p>
+            <div class="chip-row">
+              <span class="chip">EDA</span>
+              <span class="chip">AI-driven analysis</span>
+              <span class="chip">Risk profiling</span>
+              <span class="chip">Data storytelling</span>
+            </div>
+          </article>
+          <article class="achieve-card tilt reveal delay-1" data-tilt>
+            <span class="achieve-year">2026</span>
+            <h4>Krithoathon 4.0</h4>
+            <p class="muted">National-Level Hackathon · VNR VJIET</p>
+            <p>Built the Oral Cancer Detection AI system as a multimodal clinical decision-support project.</p>
+          </article>
+          <article class="achieve-card tilt reveal delay-2" data-tilt>
+            <span class="achieve-year">2026</span>
+            <h4>Upside Down Technical Competition</h4>
+            <p class="muted">COSMOS 2026 · GDG on Campus, GRIET</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORING NOW -->
+    <section id="exploring" class="section exploring">
+      <div class="container">
+        <div class="section-label reveal">08 / NOW</div>
+        <h2 class="section-title reveal">What I'm Exploring Now</h2>
+        <div class="orbit-wrap reveal" id="orbit">
+          <div class="orbit-core">
+            <span>AI</span>
+            <small>Focus</small>
+          </div>
+          <div class="orbit-ring r1">
+            <span class="orbit-node large" style="--i:0">Machine Learning</span>
+            <span class="orbit-node large" style="--i:1">Deep Learning</span>
+            <span class="orbit-node large" style="--i:2">Generative AI</span>
+          </div>
+          <div class="orbit-ring r2">
+            <span class="orbit-node" style="--i:0">Computer Vision</span>
+            <span class="orbit-node" style="--i:1">LLMs</span>
+            <span class="orbit-node" style="--i:2">RAG</span>
+            <span class="orbit-node" style="--i:3">AI Agents</span>
+            <span class="orbit-node" style="--i:4">Prompt Engineering</span>
+            <span class="orbit-node" style="--i:5">AI Automation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-label reveal">09 / CONTACT</div>
+        <h2 class="section-title reveal">Let's Build Something<br /><span class="grad-text">Intelligent.</span></h2>
+        <p class="section-sub reveal">
+          I'm interested in AI/ML opportunities, internships, AI research, Generative AI applications and collaborations involving intelligent systems.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card glass">
+              <h3>Location</h3>
+              <p>Hyderabad, Telangana, India</p>
+            </div>
+            <div class="info-card glass">
+              <h3>Email</h3>
+              <a href="mailto:srikanthramtenki9@gmail.com">srikanthramtenki9@gmail.com</a>
+            </div>
+            <div class="info-card glass">
+              <h3>Phone</h3>
+              <a href="tel:+916301272684">+91 63012 72684</a>
+            </div>
+            <div class="info-card glass">
+              <h3>LinkedIn</h3>
+              <a href="https://linkedin.com/in/ramtenki-srikanth-1b600737a" target="_blank" rel="noopener">ramtenki-srikanth</a>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:srikanthramtenki9@gmail.com">Contact Me</a>
+              <a class="btn btn-outline" href="https://linkedin.com/in/ramtenki-srikanth-1b600737a" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn btn-ghost" href="assets/Ramtenki_Srikanth_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal delay-1" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name" />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@email.com" />
+            </div>
+            <div class="form-row">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="Opportunity / Collaboration" />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about the role or idea..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ramtenki Srikanth · AI/ML Developer</p>
+      <p class="muted">Building intelligent systems with Machine Learning, Deep Learning &amp; Computer Vision.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
